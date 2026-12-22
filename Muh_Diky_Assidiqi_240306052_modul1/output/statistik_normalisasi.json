@@ -1,0 +1,12 @@
+{
+  "dokumen_awal": 100002,
+  "dokumen_diproses": 70156,
+  "token_sebelum_stopword": 709381,
+  "token_setelah_stopword": 464320,
+  "token_setelah_stemming": 462399,
+  "token_setelah_split_processed_text": 462701,
+  "dokumen_kosong_setelah_cleaning": 622,
+  "dokumen_kosong_setelah_preprocessing": 1065,
+  "dokumen_rating_kosong": 1,
+  "kata_slang_dinormalisasi": 30547
+}

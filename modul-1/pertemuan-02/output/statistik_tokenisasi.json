@@ -1,0 +1,15 @@
+{
+  "dokumen_awal": 100002,
+  "dokumen_bersih": 70156,
+  "total_kata": 714343,
+  "total_token": 781434,
+  "selisih_total": 67091,
+  "rata_rata_kata": 10.182208221677405,
+  "rata_rata_token": 11.138519870003991,
+  "median_token": 7.0,
+  "min_token": 1,
+  "maks_token": 489,
+  "dokumen_token_lebih_banyak": 23405,
+  "dokumen_token_sama": 46751,
+  "dokumen_token_lebih_sedikit": 0
+}

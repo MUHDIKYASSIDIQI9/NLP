@@ -1,0 +1,11 @@
+﻿metode,rank,dokumen,skor,ulasan
+TF-IDF,1,37,0.48665973297467163,"ini kenapa kita tidak bisa putar lagu harus bayar ke mode premium. tiba"" banget. lagunya kita nggak bisa milih mau lagu apa karena lagunya di atur.kecewa banget sama Spotify"
+TF-IDF,2,66,0.38178777797468083,kecewa banyak sekali lagu yang sekarang harus berlangganan premium padahal kita yang pakai premium aja sudah kena iklan 3-4
+TF-IDF,3,61,0.3350657657846896,"aplikasinya bagus tapi tolong jangan sikit"" suruh orang Premiumkan milih lagu aja di suruh premium gak semua orang bisa Premiumkan"
+TF-IDF,4,54,0.3131538499789163,kebanyakan iklan dan apa apa premium bahkan pengen mutar musik aja harus premium
+TF-IDF,5,74,0.30952861819373567,sumpah spotify jelek banget sekarang apa apa premium dikit dikit premium orang tuh pengen milih lagu sendiri ini mau pilih lagu aja premium aneh tau ga bikin males buka spotify lagi lama lama ntar buka aplikasi juga harus premium aneh tau ga
+Sentence Transformer,1,45,0.7435578107833862,denger music tanpa ribet di premium mantaaaapppppp
+Sentence Transformer,2,84,0.6768364310264587,sangar bermanfaar
+Sentence Transformer,3,66,0.6419128179550171,kecewa banyak sekali lagu yang sekarang harus berlangganan premium padahal kita yang pakai premium aja sudah kena iklan 3-4
+Sentence Transformer,4,28,0.6403242349624634,rekomendasi banget buat dengerin lagu((mines harus bayar langganan(opsional))
+Sentence Transformer,5,39,0.6294200420379639,musik nya ok cuma nggak bisa di download karena harus bayar please yah tolong di perbaiki ini ok

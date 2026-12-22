@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="id" id="719ceacb973c48f69f01284c81fc85ba-0" class="displacy" width="710" height="247.0" direction="ltr" style="max-width: none; height: 247.0px; color: #111111; background: #ffffff; font-family: Arial; direction: ltr">
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="50">terjadi</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="50">VERB</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="160">kesalahan</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="160">NOUN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="270">Mulu</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="270">PROPN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="380">gak</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="380">VERB</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="490">biasa</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="490">ADJ</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="157.0">
+    <tspan class="displacy-word" fill="currentColor" x="600">masuk</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="600">VERB</tspan>
+</text>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-719ceacb973c48f69f01284c81fc85ba-0-0" stroke-width="2px" d="M62,112.0 62,93.66666666666667 157.0,93.66666666666667 157.0,112.0" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-719ceacb973c48f69f01284c81fc85ba-0-0" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">obj</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M157.0,114.0 L161.0,106.0 153.0,106.0" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-719ceacb973c48f69f01284c81fc85ba-0-1" stroke-width="2px" d="M172,112.0 172,93.66666666666667 267.0,93.66666666666667 267.0,112.0" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-719ceacb973c48f69f01284c81fc85ba-0-1" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">nmod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M267.0,114.0 L271.0,106.0 263.0,106.0" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-719ceacb973c48f69f01284c81fc85ba-0-2" stroke-width="2px" d="M392,112.0 392,75.33333333333334 600.0,75.33333333333334 600.0,112.0" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-719ceacb973c48f69f01284c81fc85ba-0-2" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">advmod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M392,114.0 L388,106.0 396,106.0" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-719ceacb973c48f69f01284c81fc85ba-0-3" stroke-width="2px" d="M502,112.0 502,93.66666666666667 597.0,93.66666666666667 597.0,112.0" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-719ceacb973c48f69f01284c81fc85ba-0-3" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">advmod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M502,114.0 L498,106.0 506,106.0" fill="currentColor"/>
+</g>
+</svg>

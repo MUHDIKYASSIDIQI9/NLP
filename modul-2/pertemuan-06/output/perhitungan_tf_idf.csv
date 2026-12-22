@@ -1,0 +1,2 @@
+dokumen,kata,frekuensi,total_token_vektor,jumlah_dokumen,document_frequency,tf_teori,idf_teori,tfidf_teori,idf_smooth_sklearn,tfidf_l2_sklearn
+D0,app,1,4,1000,14,0.25,4.268697949366879,1.0671744873417197,5.200704578213011,0.600418726119529

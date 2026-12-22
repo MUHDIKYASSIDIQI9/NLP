@@ -1,0 +1,30 @@
+{
+  "dokumen_modul1": 70156,
+  "dokumen_kosong": 1065,
+  "dokumen_valid": 69091,
+  "dokumen_sample": 1000,
+  "max_features": 5000,
+  "shape_bow": [
+    1000,
+    1558
+  ],
+  "shape_tfidf": [
+    1000,
+    1558
+  ],
+  "nonzero_bow": 6112,
+  "sparsity_bow_persen": 99.60770218228498,
+  "sparsity_tfidf_persen": 99.60770218228498,
+  "pasangan_paling_mirip": [
+    "D0",
+    "D3"
+  ],
+  "similarity_pasangan": 0.08569668253081766,
+  "query_baru": "premium putar lagu",
+  "dokumen_teratas_query": "D914",
+  "score_teratas_query": 0.5343361288475688,
+  "dokumen_tugas_perbandingan": "D37",
+  "kata_perubahan_terbesar": "lagu",
+  "pangsa_bow": 0.25,
+  "pangsa_tfidf": 0.1483115561840946
+}

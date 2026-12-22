@@ -1,0 +1,3 @@
+metode,dokumen,vocabulary,total_elemen,nonzero,sparsity_persen,estimasi_dense_bytes,csr_bytes,penghematan_memori_persen
+BoW,1000,1558,1558000,6112,99.60770218228498,12464000,77348,99.37942875481386
+TF-IDF,1000,1558,1558000,6112,99.60770218228498,12464000,77348,99.37942875481386

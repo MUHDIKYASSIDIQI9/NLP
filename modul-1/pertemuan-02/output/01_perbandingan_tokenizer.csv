@@ -1,0 +1,10 @@
+﻿Teks,split(),NLTK,spaCy (id)
+Saya belajar NLP.,"['Saya', 'belajar', 'NLP.']","['Saya', 'belajar', 'NLP', '.']","['Saya', 'belajar', 'NLP', '.']"
+Bagus banget!!!,"['Bagus', 'banget!!!']","['Bagus', 'banget', '!', '!', '!']","['Bagus', 'banget', '!', '!', '!']"
+Harga Rp50.000,"['Harga', 'Rp50.000']","['Harga', 'Rp50.000']","['Harga', 'Rp', '50.000']"
+email@example.com,['email@example.com'],"['email', '@', 'example.com']",['email@example.com']
+https://example.com,['https://example.com'],"['https', ':', '//example.com']",['https://example.com']
+yg bagus bgt sih,"['yg', 'bagus', 'bgt', 'sih']","['yg', 'bagus', 'bgt', 'sih']","['yg', 'bagus', 'bgt', 'sih']"
+dgn,['dgn'],['dgn'],['dgn']
+kak,['kak'],['kak'],['kak']
+ga bisa denger lagu JKT48 lagi gara² selalu di tanya mau premium gak👊🏻,"['ga', 'bisa', 'denger', 'lagu', 'JKT48', 'lagi', 'gara²', 'selalu', 'di', 'tanya', 'mau', 'premium', 'gak👊🏻']","['ga', 'bisa', 'denger', 'lagu', 'JKT48', 'lagi', 'gara²', 'selalu', 'di', 'tanya', 'mau', 'premium', 'gak👊🏻']","['ga', 'bisa', 'denger', 'lagu', 'JKT48', 'lagi', 'gara²', 'selalu', 'di', 'tanya', 'mau', 'premium', 'gak', '👊', '🏻']"

@@ -1,0 +1,19 @@
+{
+  "jenis_attention": [
+    "Bahdanau",
+    "Scaled Dot-Product",
+    "Self-Attention"
+  ],
+  "perubahan_bobot_mean_abs": 0.013601244427263737,
+  "tiga_ulasan": 3,
+  "encoder_shape": [
+    1,
+    5,
+    64
+  ],
+  "attention_weights_shape": [
+    1,
+    5
+  ],
+  "catatan": "Simulasi bobot manual dan inisialisasi acak; bukan hasil pelatihan."
+}

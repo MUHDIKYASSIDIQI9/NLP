@@ -1,0 +1,3 @@
+model,ngram_unik,total_ngram,coverage_persen
+Bigram gabungan,183476,462700,0.035792172018509934
+Trigram gabungan,363763,462699,3.1342361019522594e-06

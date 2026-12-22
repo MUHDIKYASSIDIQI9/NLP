@@ -1,0 +1,7 @@
+teks,split,NLTK,spaCy blank id
+Bagus banget!!!,"['Bagus', 'banget!!!']","['Bagus', 'banget', '!', '!', '!']","['Bagus', 'banget', '!', '!', '!']"
+Harga Rp50.000.,"['Harga', 'Rp50.000.']","['Harga', 'Rp50.000', '.']","['Harga', 'Rp', '50.000', '.']"
+yg bagus bgt sih,"['yg', 'bagus', 'bgt', 'sih']","['yg', 'bagus', 'bgt', 'sih']","['yg', 'bagus', 'bgt', 'sih']"
+https://example.com,['https://example.com'],"['https', ':', '//example.com']",['https://example.com']
+gk suka iklan,"['gk', 'suka', 'iklan']","['gk', 'suka', 'iklan']","['gk', 'suka', 'iklan']"
+suka banget sama ni app,"['suka', 'banget', 'sama', 'ni', 'app']","['suka', 'banget', 'sama', 'ni', 'app']","['suka', 'banget', 'sama', 'ni', 'app']"

@@ -1,0 +1,4 @@
+model,jumlah_token_per_ngram,total_ngram,ngram_unik,kemungkinan_teoritis,coverage_persen
+Unigram,1,462701,22641,22641,100.0
+Bigram,2,393610,149517,512614881,0.029167510648213116
+Trigram,3,330798,254452,11606113520721,2.192396270687113e-06

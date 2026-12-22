@@ -1,0 +1,87 @@
+﻿nomor,kalimat,token,POS,lemma
+1,sangat bagus & keren aplikasi ini 😂👍,sangat,ADV,sangat
+1,sangat bagus & keren aplikasi ini 😂👍,bagus,ADJ,bagus
+1,sangat bagus & keren aplikasi ini 😂👍,&,PUNCT,&
+1,sangat bagus & keren aplikasi ini 😂👍,keren,NOUN,keren
+1,sangat bagus & keren aplikasi ini 😂👍,aplikasi,NOUN,aplikasi
+1,sangat bagus & keren aplikasi ini 😂👍,ini,DET,ini
+1,sangat bagus & keren aplikasi ini 😂👍,😂,PROPN,😂
+1,sangat bagus & keren aplikasi ini 😂👍,👍,PROPN,👍
+2,"Kecewa, sekarang lagu dibatasin perhari!",Kecewa,PROPN,Kecewa
+2,"Kecewa, sekarang lagu dibatasin perhari!",",",PUNCT,","
+2,"Kecewa, sekarang lagu dibatasin perhari!",sekarang,NOUN,sekarang
+2,"Kecewa, sekarang lagu dibatasin perhari!",lagu,NOUN,lagu
+2,"Kecewa, sekarang lagu dibatasin perhari!",dibatasin,PROPN,dibatasin
+2,"Kecewa, sekarang lagu dibatasin perhari!",perhari,NOUN,perhari
+2,"Kecewa, sekarang lagu dibatasin perhari!",!,PUNCT,!
+3,bagus banget bisa dengerin musik saat offline,bagus,ADJ,bagus
+3,bagus banget bisa dengerin musik saat offline,banget,ADJ,banget
+3,bagus banget bisa dengerin musik saat offline,bisa,AUX,bisa
+3,bagus banget bisa dengerin musik saat offline,dengerin,VERB,dengerin
+3,bagus banget bisa dengerin musik saat offline,musik,NOUN,musik
+3,bagus banget bisa dengerin musik saat offline,saat,NOUN,saat
+3,bagus banget bisa dengerin musik saat offline,offline,NOUN,offline
+4,Apa apa harus pake primium skip aja ada limitnya,Apa,PRON,apa
+4,Apa apa harus pake primium skip aja ada limitnya,apa,PRON,apa
+4,Apa apa harus pake primium skip aja ada limitnya,harus,AUX,harus
+4,Apa apa harus pake primium skip aja ada limitnya,pake,X,pake
+4,Apa apa harus pake primium skip aja ada limitnya,primium,NOUN,primium
+4,Apa apa harus pake primium skip aja ada limitnya,skip,PROPN,skip
+4,Apa apa harus pake primium skip aja ada limitnya,aja,VERB,aja
+4,Apa apa harus pake primium skip aja ada limitnya,ada,VERB,ada
+4,Apa apa harus pake primium skip aja ada limitnya,limit,NOUN,limit
+4,Apa apa harus pake primium skip aja ada limitnya,nya,PRON,dia
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,bagus,ADJ,bagus
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,untuk,SCONJ,untuk
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,yang,PRON,yang
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,suka,VERB,suka
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,banyak,NUM,banyak
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,masalah,NOUN,masalah
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,jadi,VERB,jadi
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,relaks,NOUN,relaks
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,dengerin,NOUN,dengerin
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,lagu,NOUN,lagu
+6,bagus banget tampilan lirik nya jelas banget,bagus,ADJ,bagus
+6,bagus banget tampilan lirik nya jelas banget,banget,VERB,banget
+6,bagus banget tampilan lirik nya jelas banget,tampilan,NOUN,tampil
+6,bagus banget tampilan lirik nya jelas banget,lirik,NOUN,lirik
+6,bagus banget tampilan lirik nya jelas banget,nya,PRON,dia
+6,bagus banget tampilan lirik nya jelas banget,jelas,ADJ,jelas
+6,bagus banget tampilan lirik nya jelas banget,banget,NOUN,banget
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,Bagus,ADJ,bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,pake,X,pake
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,banget,X,banget
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,soal,NOUN,soal
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,nya,PRON,dia
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,bisa,AUX,bisa
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,montek,VERB,montek
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,kufra,X,kufra
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,sambil,ADP,sambil
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,denger,X,denger
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,DJ,PROPN,DJ
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,CIRO,PROPN,CIRO
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,CIRO,PROPN,CIRO
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,😈
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,😈
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,😈
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,mempunyai,VERB,punya
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,banyak,DET,banyak
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,lagu,NOUN,lagu
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,dari,ADP,dari
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,berbagai,DET,berbagai
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,penyanyi,NOUN,nyanyi
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,negeri,NOUN,negeri
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,maupun,CCONJ,maupun
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,luar,NOUN,luar
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,negeri,NOUN,negeri
+9,terjadi kesalahan Mulu gak biasa masuk,terjadi,VERB,jadi
+9,terjadi kesalahan Mulu gak biasa masuk,kesalahan,NOUN,salah
+9,terjadi kesalahan Mulu gak biasa masuk,Mulu,PROPN,Mulu
+9,terjadi kesalahan Mulu gak biasa masuk,gak,VERB,gak
+9,terjadi kesalahan Mulu gak biasa masuk,biasa,ADJ,biasa
+9,terjadi kesalahan Mulu gak biasa masuk,masuk,VERB,masuk
+10,enak dan banyak lagu menarik,enak,ADJ,enak
+10,enak dan banyak lagu menarik,dan,CCONJ,dan
+10,enak dan banyak lagu menarik,banyak,NUM,banyak
+10,enak dan banyak lagu menarik,lagu,NOUN,lagu
+10,enak dan banyak lagu menarik,menarik,VERB,menarik

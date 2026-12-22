@@ -1,0 +1,19 @@
+{
+  "dokumen_awal": 100002,
+  "kolom_awal": 6,
+  "ulasan_kosong": 1,
+  "duplikat_baris": 0,
+  "duplikat_teks": 29845,
+  "teks_rating_bertentangan": 899,
+  "dokumen_bersih": 70156,
+  "karakter": 4300213,
+  "kata": 714343,
+  "rata_rata_kata": 10.182208221677405,
+  "median_kata": 6.0,
+  "dokumen_terpendek_kata": 1,
+  "dokumen_terpanjang_kata": 109,
+  "missing_rating_bersih": 1,
+  "kalimat": 81393,
+  "token_nltk": 781436,
+  "selisih_token_kata": 67093
+}

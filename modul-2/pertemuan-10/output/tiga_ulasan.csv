@@ -1,0 +1,4 @@
+﻿ulasan,teks,jumlah_token,shape,jumlah_bobot_baris_min,jumlah_bobot_baris_max
+1,tidak denger lagu jkt gara premium tidak,7,"(7, 7)",1.0,1.0000001192092896
+2,lagu bagus banget ngapa ngapain,5,"(5, 5)",0.9999999403953552,1.0000001192092896
+3,sih cuman main lagu doang kirain gratis tidak bagus,9,"(9, 9)",0.9999998807907104,1.0000001192092896

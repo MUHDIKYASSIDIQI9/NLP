@@ -1,0 +1,7 @@
+﻿jenis,kalimat_1,kalimat_2,cosine
+mirip,Saya menyukai musik di Spotify.,Aku senang mendengarkan lagu di aplikasi ini.,0.5700982809066772
+mirip,Iklan terlalu sering muncul.,Promosi yang terus hadir sangat mengganggu.,0.6999752521514893
+mirip,Biaya langganan terlalu mahal.,Harga paket premium tidak terjangkau.,0.5082029104232788
+ambigu,Bunga mawar merah itu indah.,Bunga tabungan bank naik bulan ini.,0.05415819212794304
+ambigu,Saya bisa berenang jauh.,Bisa ular kobra sangat berbahaya.,0.07943754643201828
+ambigu,Saya pergi ke bank untuk menabung.,Kami duduk di tepi bank sungai.,0.316045880317688

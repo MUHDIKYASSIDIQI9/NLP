@@ -1,0 +1,77 @@
+{
+  "dataset_valid_unik": 58790,
+  "train": 2000,
+  "validation": 500,
+  "test": 500,
+  "long_test": 33,
+  "vocabulary": 1154,
+  "device": "cpu",
+  "rating_classes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "baseline_majority": 0.558,
+  "results": [
+    {
+      "model": "RNN",
+      "test_accuracy": 0.65,
+      "test_loss": 1.016897156715393,
+      "test_macro_f1": 0.2763682767747424,
+      "parameter": 247813
+    },
+    {
+      "model": "LSTM",
+      "test_accuracy": 0.674,
+      "test_loss": 0.9627810640335083,
+      "test_macro_f1": 0.3069266214161122,
+      "parameter": 1070597
+    },
+    {
+      "model": "GRU",
+      "test_accuracy": 0.66,
+      "test_loss": 1.0012955646514892,
+      "test_macro_f1": 0.2996321194597057,
+      "parameter": 840197
+    },
+    {
+      "model": "BiLSTM",
+      "test_accuracy": 0.664,
+      "test_loss": 0.9597714977264404,
+      "test_macro_f1": 0.32293615637216455,
+      "parameter": 2517765
+    }
+  ],
+  "long_results": [
+    {
+      "model": "RNN",
+      "n": 33,
+      "accuracy": 0.3333333333333333,
+      "loss": 1.7272742986679077,
+      "macro_f1": 0.1417956656346749
+    },
+    {
+      "model": "LSTM",
+      "n": 33,
+      "accuracy": 0.3333333333333333,
+      "loss": 1.7664309740066528,
+      "macro_f1": 0.1508771929824561
+    },
+    {
+      "model": "GRU",
+      "n": 33,
+      "accuracy": 0.2727272727272727,
+      "loss": 1.857862949371338,
+      "macro_f1": 0.11087719298245613
+    },
+    {
+      "model": "BiLSTM",
+      "n": 33,
+      "accuracy": 0.36363636363636365,
+      "loss": 1.9372731447219849,
+      "macro_f1": 0.17266922094508302
+    }
+  ]
+}

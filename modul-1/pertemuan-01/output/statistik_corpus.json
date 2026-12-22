@@ -1,0 +1,42 @@
+{
+  "dokumen_awal": 100002,
+  "kolom_awal": 6,
+  "ulasan_kosong": 1,
+  "duplikat_baris": 0,
+  "duplikat_teks": 29845,
+  "teks_rating_bertentangan": 899,
+  "dokumen_bersih": 70156,
+  "kata": 714343,
+  "kalimat": 81393,
+  "karakter": 4300213,
+  "rata_rata_kata": 10.182208221677405,
+  "median_kata": 6.0,
+  "kuartil_1": 3.0,
+  "kuartil_3": 12.0,
+  "simpangan_baku_kata": 11.556552240334943,
+  "dokumen_terpendek_kata": 1,
+  "dokumen_terpanjang_kata": 109,
+  "missing_rating_bersih": 1,
+  "rating_awal": {
+    "1": 16088,
+    "2": 3601,
+    "3": 4641,
+    "4": 8299,
+    "5": 67371
+  },
+  "rating_bersih": {
+    "1": 14649,
+    "2": 3377,
+    "3": 4138,
+    "4": 6359,
+    "5": 41632
+  },
+  "missing_per_kolom": {
+    "Nama User": 0,
+    "Ulasan": 1,
+    "Rating": 2,
+    "Tanggal": 2,
+    "Likes": 2,
+    "Versi App": 27735
+  }
+}

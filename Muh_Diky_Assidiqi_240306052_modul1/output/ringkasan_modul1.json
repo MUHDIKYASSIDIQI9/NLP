@@ -1,0 +1,113 @@
+{
+  "corpus": {
+    "dokumen_awal": 100002,
+    "kolom_awal": 6,
+    "ulasan_kosong": 1,
+    "duplikat_baris": 0,
+    "duplikat_teks": 29845,
+    "teks_rating_bertentangan": 899,
+    "dokumen_bersih": 70156,
+    "karakter": 4300213,
+    "kata": 714343,
+    "rata_rata_kata": 10.182208221677405,
+    "median_kata": 6.0,
+    "dokumen_terpendek_kata": 1,
+    "dokumen_terpanjang_kata": 109,
+    "missing_rating_bersih": 1,
+    "kalimat": 81393,
+    "token_nltk": 781436,
+    "selisih_token_kata": 67093
+  },
+  "preprocessing": {
+    "dokumen_awal": 100002,
+    "dokumen_diproses": 70156,
+    "token_sebelum_stopword": 709381,
+    "token_setelah_stopword": 464320,
+    "token_setelah_stemming": 462399,
+    "token_setelah_split_processed_text": 462701,
+    "dokumen_kosong_setelah_cleaning": 622,
+    "dokumen_kosong_setelah_preprocessing": 1065,
+    "dokumen_rating_kosong": 1,
+    "kata_slang_dinormalisasi": 30547
+  },
+  "linguistic": {
+    "model": "id_core_news_sm",
+    "model_version": "0.6.1",
+    "spacy_version": "3.8.21",
+    "jumlah_kalimat": 10,
+    "jumlah_token": 86,
+    "distribusi_pos": {
+      "ADV": 1,
+      "ADJ": 9,
+      "PUNCT": 3,
+      "NOUN": 25,
+      "DET": 3,
+      "PROPN": 12,
+      "AUX": 3,
+      "VERB": 12,
+      "PRON": 6,
+      "X": 5,
+      "SCONJ": 1,
+      "NUM": 2,
+      "ADP": 2,
+      "CCONJ": 2
+    },
+    "distribusi_dependency": {
+      "advmod": 3,
+      "amod": 7,
+      "punct": 3,
+      "ROOT": 15,
+      "compound": 7,
+      "det": 7,
+      "advcl": 4,
+      "nsubj": 6,
+      "aux": 3,
+      "obl": 2,
+      "nmod": 5,
+      "obj": 7,
+      "mark": 1,
+      "acl": 1,
+      "nmod:poss": 2,
+      "case": 3,
+      "flat:name": 6,
+      "nmod:lmod": 1,
+      "conj": 2,
+      "cc": 1
+    }
+  },
+  "ngram": {
+    "dokumen_model": 69091,
+    "total_token": 462701,
+    "vocabulary": 22641,
+    "bigram_unik": 149517,
+    "trigram_unik": 254452,
+    "bigram_gabungan_unik": 183476,
+    "trigram_gabungan_unik": 363763,
+    "coverage_bigram_persen": 0.029167510648213116,
+    "coverage_trigram_persen": 2.192396270687113e-06,
+    "top_unigram": {
+      "lagu": 25382,
+      "bagus": 16696,
+      "tidak": 15526,
+      "iklan": 13465,
+      "nya": 12753
+    },
+    "top_bigram": {
+      "lagu nya": 2544,
+      "bagus banget": 2498,
+      "dengerin lagu": 2246,
+      "iklan nya": 1949,
+      "dengar lagu": 1773
+    },
+    "top_trigram": {
+      "aplikasi nya bagus": 481,
+      "dikit dikit premium": 267,
+      "apk nya bagus": 262,
+      "lagu nya bagus": 254,
+      "banget dengerin lagu": 251
+    },
+    "jumlah_kalimat_uji": 10,
+    "jumlah_zero_probability": 5,
+    "konteks_prediksi": 5
+  }
+}

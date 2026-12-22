@@ -1,0 +1,20 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dokumen": 100,
+  "dimensi": 384,
+  "pasangan": 6,
+  "uji_token": 3,
+  "pca_variansi": 0.2491033375263214,
+  "cluster_counts": {
+    "1": 35,
+    "2": 24,
+    "3": 22,
+    "0": 10,
+    "4": 9
+  },
+  "query": "premium putar lagu",
+  "rata_rata_similarity": {
+    "ambigu": 0.1498805396258831,
+    "mirip": 0.5927588144938151
+  }
+}

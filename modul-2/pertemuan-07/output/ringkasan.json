@@ -1,0 +1,10 @@
+{
+  "dokumen": 69091,
+  "dimensi": 100,
+  "vocab_skipgram": 9062,
+  "vocab_cbow": 9062,
+  "vocab_fasttext": 9062,
+  "pasangan": 6,
+  "operasi_vektor": 3,
+  "oov_diuji": 4
+}

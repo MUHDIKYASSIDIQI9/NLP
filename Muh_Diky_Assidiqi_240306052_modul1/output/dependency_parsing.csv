@@ -1,0 +1,87 @@
+﻿nomor,kalimat,token,POS,dependency,head
+1,sangat bagus & keren aplikasi ini 😂👍,sangat,ADV,advmod,bagus
+1,sangat bagus & keren aplikasi ini 😂👍,bagus,ADJ,amod,keren
+1,sangat bagus & keren aplikasi ini 😂👍,&,PUNCT,punct,bagus
+1,sangat bagus & keren aplikasi ini 😂👍,keren,NOUN,ROOT,keren
+1,sangat bagus & keren aplikasi ini 😂👍,aplikasi,NOUN,compound,keren
+1,sangat bagus & keren aplikasi ini 😂👍,ini,DET,det,aplikasi
+1,sangat bagus & keren aplikasi ini 😂👍,😂,PROPN,advcl,keren
+1,sangat bagus & keren aplikasi ini 😂👍,👍,PROPN,ROOT,👍
+2,"Kecewa, sekarang lagu dibatasin perhari!",Kecewa,PROPN,nsubj,perhari
+2,"Kecewa, sekarang lagu dibatasin perhari!",",",PUNCT,punct,Kecewa
+2,"Kecewa, sekarang lagu dibatasin perhari!",sekarang,NOUN,det,lagu
+2,"Kecewa, sekarang lagu dibatasin perhari!",lagu,NOUN,nsubj,perhari
+2,"Kecewa, sekarang lagu dibatasin perhari!",dibatasin,PROPN,compound,lagu
+2,"Kecewa, sekarang lagu dibatasin perhari!",perhari,NOUN,ROOT,perhari
+2,"Kecewa, sekarang lagu dibatasin perhari!",!,PUNCT,punct,perhari
+3,bagus banget bisa dengerin musik saat offline,bagus,ADJ,amod,banget
+3,bagus banget bisa dengerin musik saat offline,banget,ADJ,ROOT,banget
+3,bagus banget bisa dengerin musik saat offline,bisa,AUX,aux,dengerin
+3,bagus banget bisa dengerin musik saat offline,dengerin,VERB,advcl,banget
+3,bagus banget bisa dengerin musik saat offline,musik,NOUN,obl,dengerin
+3,bagus banget bisa dengerin musik saat offline,saat,NOUN,obl,dengerin
+3,bagus banget bisa dengerin musik saat offline,offline,NOUN,ROOT,offline
+4,Apa apa harus pake primium skip aja ada limitnya,Apa,PRON,nsubj,ada
+4,Apa apa harus pake primium skip aja ada limitnya,apa,PRON,compound,Apa
+4,Apa apa harus pake primium skip aja ada limitnya,harus,AUX,aux,ada
+4,Apa apa harus pake primium skip aja ada limitnya,pake,X,nsubj,ada
+4,Apa apa harus pake primium skip aja ada limitnya,primium,NOUN,compound,pake
+4,Apa apa harus pake primium skip aja ada limitnya,skip,PROPN,nmod,pake
+4,Apa apa harus pake primium skip aja ada limitnya,aja,VERB,amod,skip
+4,Apa apa harus pake primium skip aja ada limitnya,ada,VERB,ROOT,ada
+4,Apa apa harus pake primium skip aja ada limitnya,limit,NOUN,obj,ada
+4,Apa apa harus pake primium skip aja ada limitnya,nya,PRON,det,limit
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,bagus,ADJ,ROOT,bagus
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,untuk,SCONJ,mark,suka
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,yang,PRON,nsubj,suka
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,suka,VERB,advcl,bagus
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,banyak,NUM,det,masalah
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,masalah,NOUN,obj,suka
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,jadi,VERB,acl,masalah
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,relaks,NOUN,obj,jadi
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,dengerin,NOUN,compound,relaks
+5,bagus untuk yang suka banyak masalah jadi relaks dengerin lagu,lagu,NOUN,ROOT,lagu
+6,bagus banget tampilan lirik nya jelas banget,bagus,ADJ,amod,banget
+6,bagus banget tampilan lirik nya jelas banget,banget,VERB,ROOT,banget
+6,bagus banget tampilan lirik nya jelas banget,tampilan,NOUN,obj,banget
+6,bagus banget tampilan lirik nya jelas banget,lirik,NOUN,compound,tampilan
+6,bagus banget tampilan lirik nya jelas banget,nya,PRON,nmod:poss,lirik
+6,bagus banget tampilan lirik nya jelas banget,jelas,ADJ,amod,banget
+6,bagus banget tampilan lirik nya jelas banget,banget,NOUN,ROOT,banget
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,Bagus,ADJ,ROOT,Bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,pake,X,nmod,Bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,banget,X,amod,Bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,soal,NOUN,nsubj,montek
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,nya,PRON,nmod:poss,soal
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,bisa,AUX,aux,montek
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,montek,VERB,advcl,Bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,kufra,X,obj,montek
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,sambil,ADP,case,denger
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,denger,X,nmod,Bagus
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,DJ,PROPN,flat:name,denger
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,CIRO,PROPN,flat:name,DJ
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,CIRO,PROPN,flat:name,CIRO
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,flat:name,CIRO
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,flat:name,😈
+7,Bagus pake banget soalnya bisa montek kufra sambil denger DJ CIRO CIRO 😈😈😈,😈,PROPN,flat:name,😈
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,mempunyai,VERB,ROOT,mempunyai
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,banyak,DET,det,lagu
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,lagu,NOUN,obj,mempunyai
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,dari,ADP,case,penyanyi
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,berbagai,DET,det,penyanyi
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,penyanyi,NOUN,nmod,lagu
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,negeri,NOUN,compound,penyanyi
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,maupun,CCONJ,case,negeri
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,luar,NOUN,nmod:lmod,negeri
+8,mempunyai banyak lagu dari berbagai penyanyi negeri maupun luar negeri,negeri,NOUN,conj,lagu
+9,terjadi kesalahan Mulu gak biasa masuk,terjadi,VERB,ROOT,terjadi
+9,terjadi kesalahan Mulu gak biasa masuk,kesalahan,NOUN,obj,terjadi
+9,terjadi kesalahan Mulu gak biasa masuk,Mulu,PROPN,nmod,kesalahan
+9,terjadi kesalahan Mulu gak biasa masuk,gak,VERB,advmod,masuk
+9,terjadi kesalahan Mulu gak biasa masuk,biasa,ADJ,advmod,masuk
+9,terjadi kesalahan Mulu gak biasa masuk,masuk,VERB,ROOT,masuk
+10,enak dan banyak lagu menarik,enak,ADJ,ROOT,enak
+10,enak dan banyak lagu menarik,dan,CCONJ,cc,lagu
+10,enak dan banyak lagu menarik,banyak,NUM,det,lagu
+10,enak dan banyak lagu menarik,lagu,NOUN,conj,enak
+10,enak dan banyak lagu menarik,menarik,VERB,amod,lagu
